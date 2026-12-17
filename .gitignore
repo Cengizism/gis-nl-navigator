@@ -23,7 +23,7 @@ dist-ssr
 *.sln
 *.sw?
 
-.code-workspace
+*.code-workspace
 .env
 .env.local
 # Local Netlify folder
