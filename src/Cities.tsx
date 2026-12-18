@@ -90,7 +90,7 @@ const Cities = () => {
         setHoveredCity(feature);
       }
     },
-    []
+    [map]
   );
 
   const onClick = useCallback(
@@ -124,7 +124,7 @@ const Cities = () => {
       //   setHoveredCity(feature);
       // }
     },
-    [hoveredCity]
+    [map]
   );
 
   useEffect(() => {
