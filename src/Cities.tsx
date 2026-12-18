@@ -1,11 +1,16 @@
 import { useState, useEffect, useRef, useCallback } from "react";
-import {
-  Source,
-  Layer,
-  useMap,
-  FillLayer,
-  PointLike,
-} from "react-map-gl/maplibre";
+import { Source, Layer, useMap, PointLike } from "react-map-gl/maplibre";
+
+type FillLayer = {
+  id: string;
+  type: "fill";
+  source: string;
+  paint: {
+    "fill-color": string;
+    "fill-outline-color": string;
+    "fill-opacity"?: number;
+  };
+};
 import { FeatureCollection, Geometry, GeoJsonProperties } from "geojson";
 import nlCitiesTownsData from "./geodata/nl-cities-towns.json";
 import { MapGeoJSONFeature, QueryRenderedFeaturesOptions } from "maplibre-gl";
